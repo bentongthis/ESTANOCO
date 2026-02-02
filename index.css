@@ -1,0 +1,24 @@
+/* General page styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #ffffff;
+}
+
+/* Styling the header */
+header {
+    background: #333;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+/* Styling a specific section using a class */
+.content {
+    padding: 20px;
+    background: rgb(246, 245, 245);
+    margin: 10px auto;
+    max-width: 800px;
+    border-radius: 8px;
+}
